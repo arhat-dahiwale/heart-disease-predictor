@@ -1,0 +1,20 @@
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+
+# Ignore virtualenv if accidentally copied
+tfenv/
+
+archive.zip
+training_set
+test_set
+creditcard.csv
+fake_news_dataset.csv
+employee attrition.csv
+heart.csv
